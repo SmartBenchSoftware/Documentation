@@ -59,8 +59,10 @@ nav:
       - Kestrel Portal: kestrel/KestrelPortal.md
       - Settings: kestrel/Settings.md
       - Macro: kestrel/solidworks.md
+      - Quick Parse: kestrel/QuickParse.md
       - Runfile: kestrel/Runfile.md
       - Metadata Files: kestrel/MetadataFiles.md
+      - Onshape Upload: kestrel/OnshapeUpload.md
       - Changelog: kestrel/changelog.md
   - SmartLink:
       - Overview: smart-link/index.md

@@ -14,8 +14,12 @@ To use Quick Parse, start by adding files to your runfile as you normally would.
 Before using another Metadata Extraction method (Such as the macro) - click the Quick Parse button to launch the process.
 Click Start and wait for the process to complete.
 
+![Quick Parse window with files pending](images/quick-parse-start.png)
+
 Files that succeed quick parse will be marked as such in the runfile, and do not require further metadata extraction.
 Not all files are supported. Some files will require further extraction.
+
+![Quick Parse complete summary](images/quick-parse-complete.png)
 
 
 ## File Support

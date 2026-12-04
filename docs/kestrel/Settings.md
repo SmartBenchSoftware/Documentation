@@ -1,6 +1,8 @@
 # Settings
 The setup of Kestrel is important for it to function properly. It is strongly recommended to read through this entire guide before using Kestrel.
 
+![Kestrel Settings window showing Part Mappings](images/settings-part-mappings.png)
+
 
 ## Identifiers (File uniqueness)
 For Kestrel to maintain it's database of migrated files and prevent duplicates, every file is required to have an identifier.
@@ -67,6 +69,9 @@ For list type properties in Onshape, these values must match a valid "value" in 
 
 Kestrel requires 3 additional mappings for the File Uniquness, Onshape Document Name, and Version.
 These property mappings are used to setup metadata in Onshape that might not exist in the desktop CAD environment.
+
+![Additional Mappings settings](images/settings-additional-mappings.png)
+
 By default, the file uniquness and document name are set to the file path.
 It is not recommended to use File Path for the file uniqueness as it will not prevent duplicates across multiple Kestrel Users, or if there were issues with duplicate files in the legacy system.
 
