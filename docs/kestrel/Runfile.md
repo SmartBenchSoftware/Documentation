@@ -10,6 +10,15 @@ This document describes the text format used by for `runfile.txt`.
 - Location: `%appdata%/SmartBench Software/runfile.txt`
 - Format: line-based text with section headers and prefixed entries
 
+## Generating the runfile in Kestrel
+
+The first screen of the Kestrel desktop app, Runfile Generation, lets you select files and generate a runfile.
+Use **Add Files** or **Add Folder** to choose the files to migrate, then click **Save Run File**.
+
+![Runfile Generation screen in the Kestrel desktop app](images/runfile-generation-start.png)
+
+![Runfile generated for the selected files](images/runfile-generated.png)
+
 ## High-level layout
 
 A valid runfile is written in this order:

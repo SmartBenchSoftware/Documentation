@@ -3,10 +3,19 @@
 Kestrel provides an online portal for managing the migration database and logs.
 This online database allows for multiple users to migrate files with Kestrel.
 
+## Creating an Account
+
+Sign up for Kestrel at [kestrel.sbs](https://kestrel.sbs).
+You must sign up for Kestrel with the same email address as your Onshape account.
+
+![Kestrel Register page](images/portal-register.png)
+
 ## Files
 
 The Files database contains records for all items uploaded to Onshape.
 The files database in Kestrel is managed at an Onshape company level. Users in the same Onshape company will be using the same database.
+
+![Kestrel portal Files page](images/portal-files.png)
 
 ### Add items
 Items can be manually added to the files database. This can be used to include already uploaded items, or Onshape native parts to replace imported files during assembly construction.
