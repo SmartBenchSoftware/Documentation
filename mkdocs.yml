@@ -2,7 +2,7 @@ site_name: SmartBench Documentation
 
 theme:
   name: material
-  logo: sb-white.png
+  logo: assets/sb-mark.svg
   favicon: favicon.ico
   features:
     - navigation.tabs
@@ -54,8 +54,6 @@ nav:
           - Publication Updater: renaissance/all/publication-updater.md
           - Link Tab: renaissance/all/link-tab.md
           - Standard Content Metadata: renaissance/all/standard-content-metadata.md
-  - fs.place:
-      - Overview: fs-place/index.md
   - Kestrel:
       - Overview: kestrel/index.md
       - Kestrel Portal: kestrel/KestrelPortal.md

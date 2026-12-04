@@ -12,9 +12,6 @@ To learn more about our products and services - visit [www.smartbenchsoftware.co
 ### [Renaissance](renaissance/index.md)
 Renaissance is a collection of automation tools for Onshape. It includes applets for assembly workflows, part workflows, drawing workflows, and general utilities.
 
-### [fs.place](fs-place/index.md)
-Documentation for fs.place is coming soon.
-
 ### [Kestrel](kestrel/index.md)
 Documentation for Kestrel is coming soon.
 
