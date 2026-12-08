@@ -1,5 +1,14 @@
 # Kestrel Changelog
 
+## 1.3.13.0
+- New option to import only default or active configurations
+- Improvements to the SW Macro
+- Added support for virtual parts
+- Added option to share settings among a company
+- UX Fixes for folder dialog
+- Improved UX messaging for runfile saving and running migrations
+- Fixed issue with missing Onshape folder selection with mapped folders
+
 ## 1.3.12.0
 - Fixed issue with drawings and associated files being re-uploaded on subsequent runs
 
