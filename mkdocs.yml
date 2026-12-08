@@ -2,7 +2,7 @@ site_name: SmartBench Documentation
 
 theme:
   name: material
-  logo: sb-white.png
+  logo: assets/sb-mark.svg
   favicon: favicon.ico
   features:
     - navigation.tabs
@@ -53,15 +53,15 @@ nav:
           - Auto Release Export: renaissance/all/auto-release-export.md
           - Publication Updater: renaissance/all/publication-updater.md
           - Standard Content Metadata: renaissance/all/standard-content-metadata.md
-  - fs.place:
-      - Overview: fs-place/index.md
   - Kestrel:
       - Overview: kestrel/index.md
       - Kestrel Portal: kestrel/KestrelPortal.md
       - Settings: kestrel/Settings.md
       - Macro: kestrel/solidworks.md
+      - Quick Parse: kestrel/QuickParse.md
       - Runfile: kestrel/Runfile.md
       - Metadata Files: kestrel/MetadataFiles.md
+      - Onshape Upload: kestrel/OnshapeUpload.md
       - Changelog: kestrel/changelog.md
   - SmartLink:
       - Overview: smart-link/index.md
