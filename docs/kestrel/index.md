@@ -13,7 +13,7 @@ Sign up for [Kestrel Here](https://kestrel.sbs)
 Sign up for [Kestrel Here](https://kestrel.sbs).
 You must sign up for Kestrel with the same email address as your Onshape account.
 During the sign up process you will be required to log into Onshape in order to verify your account.
-Data is managed at the Onshape company level. Your Onshape account must belong to a company. When you verify your account, you must log into the enterprise/company you will migrate to.
+Data is managed at the Onshape company level. Your Onshape account must belong to a company (you must be either a professional or enterprise Onshape customer). When you verify your account, you must log into the enterprise/company you will migrate to.
 
 ### 2. Download the Kestrel App
 
